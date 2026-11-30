@@ -6,7 +6,7 @@ A full-stack machine learning web application that detects spam emails using NLP
 
 ## 🚀 Features
 
-### 🔍 Core ML Features
+###  Core ML Features
 - Spam detection using trained ML model
 - Confidence score for each prediction
 - Bulk message scanning
