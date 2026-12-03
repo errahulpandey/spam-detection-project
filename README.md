@@ -1,4 +1,4 @@
-# 📧 Spam Shield - Email Spam Detection System
+# Spam Shield - Email Spam Detection System
 
 A full-stack machine learning web application that detects spam emails using NLP and provides a modern dashboard with Gmail integration.
 
